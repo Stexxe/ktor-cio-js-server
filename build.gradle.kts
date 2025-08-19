@@ -26,8 +26,8 @@ kotlin {
     val ktor = "3.2.3"
     sourceSets {
         wasmJsMain.dependencies {
-             implementation("io.ktor:ktor-server-cio:$ktor")
-             implementation("io.ktor:ktor-server-core:$ktor")
+            implementation("io.ktor:ktor-server-cio:$ktor")
+            implementation("io.ktor:ktor-server-core:$ktor")
             implementation("io.ktor:ktor-server-content-negotiation:$ktor")
             implementation("io.ktor:ktor-serialization-kotlinx-json:$ktor")
         }
